@@ -28,7 +28,7 @@
 
 <!-- Button 1 -->
 <div align="center">
-  <a href="https://share.google/n1nS8Nm7Xwig9j2th">
+  <a href="https://share.google/YdHTZfROiZEoarlLo">
     <img src="https://img.shields.io/badge/📖%20OPEN%20THE%20GUIDE-115E59?style=for-the-badge&logo=google&labelColor=1C1917&color=FB923C" alt="Open the Guide" />
   </a>
 </div>
@@ -209,7 +209,7 @@ Keep original copies.
 
 <!-- Button 2 -->
 <div align="center">
-  <a href="https://share.google/n1nS8Nm7Xwig9j2th">
+  <a href="https://share.google/YdHTZfROiZEoarlLo">
     <img src="https://img.shields.io/badge/🚀%20START%20THE%20GUIDE-115E59?style=for-the-badge&logo=google&labelColor=1C1917&color=FB923C" alt="Start the Guide" />
   </a>
 </div>
@@ -330,7 +330,7 @@ Yes — backups are mandatory.
 
 <!-- Button 3 -->
 <div align="center">
-  <a href="https://share.google/n1nS8Nm7Xwig9j2th">
+  <a href="https://share.google/YdHTZfROiZEoarlLo">
     <img src="https://img.shields.io/badge/⬇️%20OPEN%20THE%20GUIDE-115E59?style=for-the-badge&logo=google&labelColor=1C1917&color=FB923C" alt="Open the Guide" />
   </a>
 </div>
